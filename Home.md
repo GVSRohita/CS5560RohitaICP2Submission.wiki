@@ -19,4 +19,12 @@ d. Sentiment Analysis
 ### Source code:
 ### Text file:
 ### Input:
+<img width="1080" alt="2" src="https://user-images.githubusercontent.com/22124420/73623432-8d234800-4602-11ea-9a94-e5c8c910c11a.PNG">
+<img width="1080" alt="3" src="https://user-images.githubusercontent.com/22124420/73623433-8d234800-4602-11ea-9ecc-887d78ae041d.PNG">
 ### Output:
+<img width="1080" alt="4" src="https://user-images.githubusercontent.com/22124420/73623434-8d234800-4602-11ea-801d-55ee5025eece.PNG">
+<img width="1080" alt="5" src="https://user-images.githubusercontent.com/22124420/73623435-8d234800-4602-11ea-89b0-9a2f27ab688a.PNG">
+### Server console:
+<img width="1080" alt="1" src="https://user-images.githubusercontent.com/22124420/73623431-8d234800-4602-11ea-99f6-270274f808a5.PNG">
+
+
