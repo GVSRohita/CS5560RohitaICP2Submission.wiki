@@ -16,8 +16,9 @@ a. Part-of-speech (POS) tagger
 b. Named entity recognizer (NER)
 c. Co-reference resolution system
 d. Sentiment Analysis
-### Source code:
+## Source code
 ### Text file:
+<img width="1080" alt="6" src="https://user-images.githubusercontent.com/22124420/73623546-e8553a80-4602-11ea-957e-0dee1ac3c2cb.PNG">
 ### Input:
 <img width="1080" alt="2" src="https://user-images.githubusercontent.com/22124420/73623432-8d234800-4602-11ea-9a94-e5c8c910c11a.PNG">
 <img width="1080" alt="3" src="https://user-images.githubusercontent.com/22124420/73623433-8d234800-4602-11ea-9ecc-887d78ae041d.PNG">
