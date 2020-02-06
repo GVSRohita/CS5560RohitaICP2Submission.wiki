@@ -22,6 +22,8 @@
 ### Input:
 <img width="1080" alt="2" src="https://user-images.githubusercontent.com/22124420/73623432-8d234800-4602-11ea-9a94-e5c8c910c11a.PNG">
 <img width="1080" alt="3" src="https://user-images.githubusercontent.com/22124420/73623433-8d234800-4602-11ea-9ecc-887d78ae041d.PNG">
+### Sentiment Analysis:
+<img width="565" alt="8" src="https://user-images.githubusercontent.com/22124420/73906719-84807b00-4869-11ea-9921-dcb188d8366c.PNG">
 ### Output:
 <img width="1080" alt="4" src="https://user-images.githubusercontent.com/22124420/73623434-8d234800-4602-11ea-801d-55ee5025eece.PNG">
 <img width="1080" alt="5" src="https://user-images.githubusercontent.com/22124420/73623435-8d234800-4602-11ea-89b0-9a2f27ab688a.PNG">
